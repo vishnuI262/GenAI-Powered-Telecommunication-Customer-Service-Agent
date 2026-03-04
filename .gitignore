@@ -1,0 +1,29 @@
+# Claude Code
+.claude/
+.agent-mcp/
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Original paper (not needed in repo)
+Team22-Paper.pdf

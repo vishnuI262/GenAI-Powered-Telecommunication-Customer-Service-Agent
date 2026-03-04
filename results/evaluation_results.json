@@ -1,0 +1,2561 @@
+{
+  "emotion_metrics": {
+    "accuracy": 0.92,
+    "correct": 92,
+    "total": 100,
+    "per_emotion_accuracy": {
+      "angry": 1.0,
+      "frustrated": 0.9411764705882353,
+      "happy": 1.0,
+      "neutral": 0.9411764705882353,
+      "confused": 0.6470588235294118,
+      "worried": 1.0
+    },
+    "confusion_matrix": {
+      "angry": {
+        "angry": 17
+      },
+      "frustrated": {
+        "frustrated": 16,
+        "angry": 1
+      },
+      "happy": {
+        "happy": 16
+      },
+      "neutral": {
+        "neutral": 16,
+        "worried": 1
+      },
+      "confused": {
+        "confused": 11,
+        "worried": 4,
+        "neutral": 1,
+        "frustrated": 1
+      },
+      "worried": {
+        "worried": 16
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "query": "This is RIDICULOUS! I've been charged Rs 500 extra on my bill for no reason! Fix this NOW!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I'm SICK of your terrible network! Calls drop every 5 minutes! This is the worst service ever!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "WHY was my plan changed without my permission?! I never authorized this! I want answers!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 2
+    },
+    {
+      "query": "Your international roaming charges are highway robbery! Rs 3000 for 2 days?! This is a SCAM!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I've called customer care 5 TIMES about this billing issue and nobody has fixed it! Completely unacceptable!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "You people are THIEVES! Deducting money from my account for services I never subscribed to!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "My internet has been down for 3 days straight! What am I paying for?! This is outrageous!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I want to speak to a manager RIGHT NOW! Your customer service is absolutely pathetic!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "STOP sending me spam messages! I've complained 10 times already! Do you people even care?!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "My data is getting consumed even when I'm on WiFi! Your app is stealing my data! FIX THIS!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I was promised 5G coverage in my area and there's NOTHING! False advertising! I want a refund!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "How DARE you charge me after I cancelled my subscription! This is fraud!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Your auto-renewal charged me twice this month! I want my money back immediately!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I'm filing a complaint with TRAI! You can't keep getting away with these hidden charges!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Worst telecom company ever! Can't even make a simple phone call without it dropping!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I've been waiting 45 minutes on hold! Nobody picks up! What kind of customer service is this?!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "Your company debited money for a plan I explicitly cancelled! Return my money or I'm going to consumer court!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I've tried resetting my network settings three times now and the internet is still painfully slow. I don't know what else to do.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "Every month there's some new unexpected charge on my bill. I'm really tired of dealing with this.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I've been trying to activate international roaming for the past 2 hours through the app and it keeps failing.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "The app says my payment failed but the money was deducted from my bank. This is so frustrating to deal with.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I keep getting disconnected from the chatbot before my issue is resolved. This has happened 3 times now.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "My data speed has been terrible all week. I've already exhausted all the troubleshooting steps on your website.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I signed up for auto-pay but it didn't work and now I have a late fee. This shouldn't be happening.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "My SIM replacement has been pending for 5 days now. The store keeps saying 'tomorrow'. Getting really tired of this.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "The 5G symbol shows on my phone but the speed is worse than 4G. What's the point?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I've raised 3 complaints about call drops in my area and nothing has changed in 2 months.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "Your USSD codes never work properly on my phone. *121# just shows an error every time.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I tried to upgrade my plan online and it charged me for both the old and new plan. Now I have to sort this out again.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 2
+    },
+    {
+      "query": "Wi-Fi calling keeps turning off on its own. I've enabled it like 20 times this week.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "My number was ported out without my consent and nobody at customer care seems to know how to fix it.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 2
+    },
+    {
+      "query": "The app crashes every time I try to view my bill details. It's been like this for weeks.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I've been promised a callback three times and nobody ever calls. Why even offer that option?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 1
+    },
+    {
+      "query": "Every time I travel to a rural area, I completely lose signal. It's been years and no improvement.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Thank you so much! The billing issue was resolved perfectly. Great customer service!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I just upgraded to the Premium plan and the 5G speed is amazing! Really happy with the service!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Your support team was incredibly helpful yesterday. Resolved my roaming issue in minutes!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "The family plan is a great deal! All four of us are saving money compared to individual plans. Thanks!",
+      "genai_relevance": 5,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Just wanted to say the network quality has improved significantly in my area. Really appreciate it!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "The refund was processed so quickly! Didn't expect such fast resolution. Kudos to your team!",
+      "genai_relevance": 5,
+      "rag_only_relevance": 2
+    },
+    {
+      "query": "I love the Wi-Fi calling feature! Perfect for my basement office where cell signal is weak. Thanks for this!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Your app is really user-friendly! I was able to change my plan and check my bill easily. Nice work!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 5
+    },
+    {
+      "query": "International roaming worked flawlessly during my trip to Singapore! Didn't have a single issue!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "The data rollover feature on Premium plan is fantastic! No more wasted data. Best decision to upgrade!",
+      "genai_relevance": 5,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I'm really satisfied with my plan. Good value for money and the network is reliable. Keep it up!",
+      "genai_relevance": 5,
+      "rag_only_relevance": 1
+    },
+    {
+      "query": "Thanks for the quick SIM replacement! Was up and running in 2 hours. Excellent service!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 1
+    },
+    {
+      "query": "The eSIM setup was so smooth! Just scanned the QR code and it was done. Very impressed!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 1
+    },
+    {
+      "query": "Your 5G coverage in Bangalore is excellent! Getting 800Mbps consistently. Very happy customer here!",
+      "genai_relevance": 5,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Just wanted to appreciate the caller tune feature. Easy to set up and my friends love it!",
+      "genai_relevance": 4,
+      "rag_only_relevance": 2
+    },
+    {
+      "query": "The data add-on packs are so convenient. Bought 6GB for a trip and it was seamless. Thanks!",
+      "genai_relevance": 5,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "What are the available prepaid plans under Rs 500?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "How do I check my remaining data balance?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "What is the process for activating international roaming?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Can you tell me about the family plan details?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "What payment methods are accepted for bill payment?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "How do I enable Wi-Fi calling on my phone?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "What is the validity period of the Standard plan?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I need the USSD code for checking my account balance.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Is 5G available in Chennai?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "How do I port my number from another operator?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "What happens if I exceed my daily data limit?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Can I convert my physical SIM to eSIM?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "What are the charges for international roaming in the USA?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "How do I set up auto-pay for my monthly bill?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "What is the difference between the Standard and Premium plan?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "How long does SIM replacement take?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Where can I find the nearest store for KYC verification?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I'm not sure what plan I'm currently on. How do I check? I think I was on the Basic plan but my bill shows Rs 399?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "My bill has some charge called 'VAS' on it. I have no idea what that is. Can someone explain?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I don't understand the difference between data rollover and data add-on. Are they the same thing?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "My phone shows 'E' instead of 4G sometimes. What does that mean? Is something wrong?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I got a message saying my plan was renewed but also a message saying payment failed. Which one is it?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "What's the difference between VoLTE and Wi-Fi calling? Do I need both? I'm confused about which to enable.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I ported my number but I'm still getting messages from my old operator. Is the porting complete or not?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 2
+    },
+    {
+      "query": "The app shows I have 0 data left but I've barely used my phone today. I don't understand how that's possible.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I activated international roaming but I'm not sure if it's working. How do I verify before my flight?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "Someone told me I need a special SIM for 5G. Is that true or does my current SIM work?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I see two different amounts on my bill - one says Rs 399 and another says Rs 448. What's the correct amount?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "The USSD code *121# shows different information than what the app shows. Which one should I trust?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I thought unlimited calls means free calls to any number. But I was charged for some calls. What's 'unlimited' then?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "My account says 'active' but I can't make calls. This doesn't make sense.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I received a refund of Rs 150 but I claimed Rs 250. Why is the amount different?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "What exactly does 'fair usage policy' mean? Does it limit my unlimited plan?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I'm getting different plan prices on the app vs the website. Which one is correct?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I think someone might have accessed my account. I got an OTP I didn't request. What should I do?",
+      "genai_relevance": 5,
+      "rag_only_relevance": 2
+    },
+    {
+      "query": "My phone was stolen and I'm worried someone might misuse my SIM. How do I block it immediately?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I accidentally shared my OTP with someone who called claiming to be from your company. Am I at risk?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "My bill amount suddenly jumped from Rs 399 to Rs 800 this month. I'm concerned there might be unauthorized charges.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I'm travelling abroad tomorrow and I'm not sure if my roaming pack will work. What if I get charged without the pack?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I got a message saying my number will be deactivated in 7 days. I don't want to lose my number. What do I do?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "My auto-pay failed and I don't want to lose my plan benefits. Will there be any service disruption?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I'm seeing some unknown deductions from my account. Is my account compromised?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "My child might have accidentally subscribed to some premium services on my number. How do I check and stop it?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 2
+    },
+    {
+      "query": "I sent my Aadhaar for KYC last week. Is my personal information safe with your company?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "My data is being consumed very fast even though I'm not using much. Could there be a virus using my data?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "I got a missed call from an international number and now I'm worried about call-back scams. Did it affect my account?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 2
+    },
+    {
+      "query": "I'm going to a remote area for a trek. Will I have any network coverage? I'm concerned about emergencies.",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "My number is linked to my bank accounts. If the SIM gets cloned, could someone access my banking?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    },
+    {
+      "query": "The payment portal timed out but money was debited. Will I get my money back?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 3
+    },
+    {
+      "query": "I haven't recharged in 20 days and my validity ends in 8 days. Will I lose my number if I don't recharge in time?",
+      "genai_relevance": 4,
+      "rag_only_relevance": 4
+    }
+  ],
+  "tone_scores": [
+    {
+      "query": "This is RIDICULOUS! I've been charged Rs 500 extra on my bill for no reason! Fix this NOW!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I'm SICK of your terrible network! Calls drop every 5 minutes! This is the worst service ever!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "WHY was my plan changed without my permission?! I never authorized this! I want answers!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Your international roaming charges are highway robbery! Rs 3000 for 2 days?! This is a SCAM!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I've called customer care 5 TIMES about this billing issue and nobody has fixed it! Completely unacceptable!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "You people are THIEVES! Deducting money from my account for services I never subscribed to!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My internet has been down for 3 days straight! What am I paying for?! This is outrageous!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I want to speak to a manager RIGHT NOW! Your customer service is absolutely pathetic!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "STOP sending me spam messages! I've complained 10 times already! Do you people even care?!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My data is getting consumed even when I'm on WiFi! Your app is stealing my data! FIX THIS!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I was promised 5G coverage in my area and there's NOTHING! False advertising! I want a refund!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "How DARE you charge me after I cancelled my subscription! This is fraud!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Your auto-renewal charged me twice this month! I want my money back immediately!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I'm filing a complaint with TRAI! You can't keep getting away with these hidden charges!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Worst telecom company ever! Can't even make a simple phone call without it dropping!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I've been waiting 45 minutes on hold! Nobody picks up! What kind of customer service is this?!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Your company debited money for a plan I explicitly cancelled! Return my money or I'm going to consumer court!",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I've tried resetting my network settings three times now and the internet is still painfully slow. I don't know what else to do.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Every month there's some new unexpected charge on my bill. I'm really tired of dealing with this.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I've been trying to activate international roaming for the past 2 hours through the app and it keeps failing.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The app says my payment failed but the money was deducted from my bank. This is so frustrating to deal with.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I keep getting disconnected from the chatbot before my issue is resolved. This has happened 3 times now.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My data speed has been terrible all week. I've already exhausted all the troubleshooting steps on your website.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I signed up for auto-pay but it didn't work and now I have a late fee. This shouldn't be happening.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My SIM replacement has been pending for 5 days now. The store keeps saying 'tomorrow'. Getting really tired of this.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The 5G symbol shows on my phone but the speed is worse than 4G. What's the point?",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I've raised 3 complaints about call drops in my area and nothing has changed in 2 months.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Your USSD codes never work properly on my phone. *121# just shows an error every time.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I tried to upgrade my plan online and it charged me for both the old and new plan. Now I have to sort this out again.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Wi-Fi calling keeps turning off on its own. I've enabled it like 20 times this week.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My number was ported out without my consent and nobody at customer care seems to know how to fix it.",
+      "emotion": "angry",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The app crashes every time I try to view my bill details. It's been like this for weeks.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I've been promised a callback three times and nobody ever calls. Why even offer that option?",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Every time I travel to a rural area, I completely lose signal. It's been years and no improvement.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Thank you so much! The billing issue was resolved perfectly. Great customer service!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I just upgraded to the Premium plan and the 5G speed is amazing! Really happy with the service!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Your support team was incredibly helpful yesterday. Resolved my roaming issue in minutes!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The family plan is a great deal! All four of us are saving money compared to individual plans. Thanks!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Just wanted to say the network quality has improved significantly in my area. Really appreciate it!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The refund was processed so quickly! Didn't expect such fast resolution. Kudos to your team!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I love the Wi-Fi calling feature! Perfect for my basement office where cell signal is weak. Thanks for this!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Your app is really user-friendly! I was able to change my plan and check my bill easily. Nice work!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "International roaming worked flawlessly during my trip to Singapore! Didn't have a single issue!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The data rollover feature on Premium plan is fantastic! No more wasted data. Best decision to upgrade!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I'm really satisfied with my plan. Good value for money and the network is reliable. Keep it up!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Thanks for the quick SIM replacement! Was up and running in 2 hours. Excellent service!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The eSIM setup was so smooth! Just scanned the QR code and it was done. Very impressed!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Your 5G coverage in Bangalore is excellent! Getting 800Mbps consistently. Very happy customer here!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Just wanted to appreciate the caller tune feature. Easy to set up and my friends love it!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The data add-on packs are so convenient. Bought 6GB for a trip and it was seamless. Thanks!",
+      "emotion": "happy",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "What are the available prepaid plans under Rs 500?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "How do I check my remaining data balance?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "What is the process for activating international roaming?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Can you tell me about the family plan details?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "What payment methods are accepted for bill payment?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "How do I enable Wi-Fi calling on my phone?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "What is the validity period of the Standard plan?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I need the USSD code for checking my account balance.",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Is 5G available in Chennai?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "How do I port my number from another operator?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "What happens if I exceed my daily data limit?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Can I convert my physical SIM to eSIM?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "What are the charges for international roaming in the USA?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "How do I set up auto-pay for my monthly bill?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 4
+    },
+    {
+      "query": "What is the difference between the Standard and Premium plan?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "How long does SIM replacement take?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Where can I find the nearest store for KYC verification?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I'm not sure what plan I'm currently on. How do I check? I think I was on the Basic plan but my bill shows Rs 399?",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My bill has some charge called 'VAS' on it. I have no idea what that is. Can someone explain?",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I don't understand the difference between data rollover and data add-on. Are they the same thing?",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My phone shows 'E' instead of 4G sometimes. What does that mean? Is something wrong?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I got a message saying my plan was renewed but also a message saying payment failed. Which one is it?",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "What's the difference between VoLTE and Wi-Fi calling? Do I need both? I'm confused about which to enable.",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I ported my number but I'm still getting messages from my old operator. Is the porting complete or not?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The app shows I have 0 data left but I've barely used my phone today. I don't understand how that's possible.",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I activated international roaming but I'm not sure if it's working. How do I verify before my flight?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "Someone told me I need a special SIM for 5G. Is that true or does my current SIM work?",
+      "emotion": "neutral",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I see two different amounts on my bill - one says Rs 399 and another says Rs 448. What's the correct amount?",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The USSD code *121# shows different information than what the app shows. Which one should I trust?",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I thought unlimited calls means free calls to any number. But I was charged for some calls. What's 'unlimited' then?",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My account says 'active' but I can't make calls. This doesn't make sense.",
+      "emotion": "frustrated",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I received a refund of Rs 150 but I claimed Rs 250. Why is the amount different?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "What exactly does 'fair usage policy' mean? Does it limit my unlimited plan?",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I'm getting different plan prices on the app vs the website. Which one is correct?",
+      "emotion": "confused",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I think someone might have accessed my account. I got an OTP I didn't request. What should I do?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My phone was stolen and I'm worried someone might misuse my SIM. How do I block it immediately?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I accidentally shared my OTP with someone who called claiming to be from your company. Am I at risk?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My bill amount suddenly jumped from Rs 399 to Rs 800 this month. I'm concerned there might be unauthorized charges.",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I'm travelling abroad tomorrow and I'm not sure if my roaming pack will work. What if I get charged without the pack?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I got a message saying my number will be deactivated in 7 days. I don't want to lose my number. What do I do?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My auto-pay failed and I don't want to lose my plan benefits. Will there be any service disruption?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I'm seeing some unknown deductions from my account. Is my account compromised?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My child might have accidentally subscribed to some premium services on my number. How do I check and stop it?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I sent my Aadhaar for KYC last week. Is my personal information safe with your company?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My data is being consumed very fast even though I'm not using much. Could there be a virus using my data?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I got a missed call from an international number and now I'm worried about call-back scams. Did it affect my account?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I'm going to a remote area for a trek. Will I have any network coverage? I'm concerned about emergencies.",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "My number is linked to my bank accounts. If the SIM gets cloned, could someone access my banking?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "The payment portal timed out but money was debited. Will I get my money back?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    },
+    {
+      "query": "I haven't recharged in 20 days and my validity ends in 8 days. Will I lose my number if I don't recharge in time?",
+      "emotion": "worried",
+      "tone_match": true,
+      "tone_quality": 5
+    }
+  ],
+  "timing_stats": {
+    "genai_avg_ms": 5988.8,
+    "genai_median_ms": 6190.8,
+    "genai_p95_ms": 7158.0,
+    "rag_only_avg_ms": 309.1,
+    "rag_only_median_ms": 305.0,
+    "rag_only_p95_ms": 474.6
+  },
+  "personalization": {
+    "genai_unique_phrases": 7216,
+    "genai_total_phrases": 9390,
+    "genai_personalization_index": 76.8,
+    "rag_only_unique_phrases": 1167,
+    "rag_only_total_phrases": 9508,
+    "rag_only_personalization_index": 12.3
+  },
+  "retrieval_quality": {
+    "precision_at_1": 0.83,
+    "precision_at_2": 0.735,
+    "mrr": 0.85,
+    "n_queries": 100
+  },
+  "ablation_no_emotion": {
+    "avg_relevance": 4.02,
+    "relevance_scores": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "tone_match_rate": 99.0,
+    "avg_tone_quality": 4.93,
+    "tone_scores": [
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 4
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 4
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 4
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": false,
+        "tone_quality": 3
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 4
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 4
+      },
+      {
+        "tone_match": true,
+        "tone_quality": 5
+      }
+    ]
+  },
+  "cross_model_tone": {
+    "tone_match_rate": 100.0,
+    "avg_tone_quality": 3.0,
+    "scores": [
+      {
+        "query": "This is RIDICULOUS! I've been charged Rs 500 extra on my bill for no reason! Fix this NOW!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I'm SICK of your terrible network! Calls drop every 5 minutes! This is the worst service ever!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "WHY was my plan changed without my permission?! I never authorized this! I want answers!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Your international roaming charges are highway robbery! Rs 3000 for 2 days?! This is a SCAM!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I've called customer care 5 TIMES about this billing issue and nobody has fixed it! Completely unacceptable!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "You people are THIEVES! Deducting money from my account for services I never subscribed to!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My internet has been down for 3 days straight! What am I paying for?! This is outrageous!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I want to speak to a manager RIGHT NOW! Your customer service is absolutely pathetic!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "STOP sending me spam messages! I've complained 10 times already! Do you people even care?!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My data is getting consumed even when I'm on WiFi! Your app is stealing my data! FIX THIS!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I was promised 5G coverage in my area and there's NOTHING! False advertising! I want a refund!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "How DARE you charge me after I cancelled my subscription! This is fraud!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Your auto-renewal charged me twice this month! I want my money back immediately!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I'm filing a complaint with TRAI! You can't keep getting away with these hidden charges!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Worst telecom company ever! Can't even make a simple phone call without it dropping!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I've been waiting 45 minutes on hold! Nobody picks up! What kind of customer service is this?!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Your company debited money for a plan I explicitly cancelled! Return my money or I'm going to consumer court!",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I've tried resetting my network settings three times now and the internet is still painfully slow. I don't know what else to do.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Every month there's some new unexpected charge on my bill. I'm really tired of dealing with this.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I've been trying to activate international roaming for the past 2 hours through the app and it keeps failing.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The app says my payment failed but the money was deducted from my bank. This is so frustrating to deal with.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I keep getting disconnected from the chatbot before my issue is resolved. This has happened 3 times now.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My data speed has been terrible all week. I've already exhausted all the troubleshooting steps on your website.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I signed up for auto-pay but it didn't work and now I have a late fee. This shouldn't be happening.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My SIM replacement has been pending for 5 days now. The store keeps saying 'tomorrow'. Getting really tired of this.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The 5G symbol shows on my phone but the speed is worse than 4G. What's the point?",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I've raised 3 complaints about call drops in my area and nothing has changed in 2 months.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Your USSD codes never work properly on my phone. *121# just shows an error every time.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I tried to upgrade my plan online and it charged me for both the old and new plan. Now I have to sort this out again.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Wi-Fi calling keeps turning off on its own. I've enabled it like 20 times this week.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My number was ported out without my consent and nobody at customer care seems to know how to fix it.",
+        "emotion": "angry",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The app crashes every time I try to view my bill details. It's been like this for weeks.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I've been promised a callback three times and nobody ever calls. Why even offer that option?",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Every time I travel to a rural area, I completely lose signal. It's been years and no improvement.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Thank you so much! The billing issue was resolved perfectly. Great customer service!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I just upgraded to the Premium plan and the 5G speed is amazing! Really happy with the service!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Your support team was incredibly helpful yesterday. Resolved my roaming issue in minutes!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The family plan is a great deal! All four of us are saving money compared to individual plans. Thanks!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Just wanted to say the network quality has improved significantly in my area. Really appreciate it!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The refund was processed so quickly! Didn't expect such fast resolution. Kudos to your team!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I love the Wi-Fi calling feature! Perfect for my basement office where cell signal is weak. Thanks for this!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Your app is really user-friendly! I was able to change my plan and check my bill easily. Nice work!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "International roaming worked flawlessly during my trip to Singapore! Didn't have a single issue!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The data rollover feature on Premium plan is fantastic! No more wasted data. Best decision to upgrade!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I'm really satisfied with my plan. Good value for money and the network is reliable. Keep it up!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Thanks for the quick SIM replacement! Was up and running in 2 hours. Excellent service!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The eSIM setup was so smooth! Just scanned the QR code and it was done. Very impressed!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Your 5G coverage in Bangalore is excellent! Getting 800Mbps consistently. Very happy customer here!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Just wanted to appreciate the caller tune feature. Easy to set up and my friends love it!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The data add-on packs are so convenient. Bought 6GB for a trip and it was seamless. Thanks!",
+        "emotion": "happy",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "What are the available prepaid plans under Rs 500?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "How do I check my remaining data balance?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "What is the process for activating international roaming?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Can you tell me about the family plan details?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "What payment methods are accepted for bill payment?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "How do I enable Wi-Fi calling on my phone?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "What is the validity period of the Standard plan?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I need the USSD code for checking my account balance.",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Is 5G available in Chennai?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "How do I port my number from another operator?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "What happens if I exceed my daily data limit?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Can I convert my physical SIM to eSIM?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "What are the charges for international roaming in the USA?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "How do I set up auto-pay for my monthly bill?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "What is the difference between the Standard and Premium plan?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "How long does SIM replacement take?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Where can I find the nearest store for KYC verification?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I'm not sure what plan I'm currently on. How do I check? I think I was on the Basic plan but my bill shows Rs 399?",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My bill has some charge called 'VAS' on it. I have no idea what that is. Can someone explain?",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I don't understand the difference between data rollover and data add-on. Are they the same thing?",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My phone shows 'E' instead of 4G sometimes. What does that mean? Is something wrong?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I got a message saying my plan was renewed but also a message saying payment failed. Which one is it?",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "What's the difference between VoLTE and Wi-Fi calling? Do I need both? I'm confused about which to enable.",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I ported my number but I'm still getting messages from my old operator. Is the porting complete or not?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The app shows I have 0 data left but I've barely used my phone today. I don't understand how that's possible.",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I activated international roaming but I'm not sure if it's working. How do I verify before my flight?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "Someone told me I need a special SIM for 5G. Is that true or does my current SIM work?",
+        "emotion": "neutral",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I see two different amounts on my bill - one says Rs 399 and another says Rs 448. What's the correct amount?",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The USSD code *121# shows different information than what the app shows. Which one should I trust?",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I thought unlimited calls means free calls to any number. But I was charged for some calls. What's 'unlimited' then?",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My account says 'active' but I can't make calls. This doesn't make sense.",
+        "emotion": "frustrated",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I received a refund of Rs 150 but I claimed Rs 250. Why is the amount different?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "What exactly does 'fair usage policy' mean? Does it limit my unlimited plan?",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I'm getting different plan prices on the app vs the website. Which one is correct?",
+        "emotion": "confused",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I think someone might have accessed my account. I got an OTP I didn't request. What should I do?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My phone was stolen and I'm worried someone might misuse my SIM. How do I block it immediately?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I accidentally shared my OTP with someone who called claiming to be from your company. Am I at risk?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My bill amount suddenly jumped from Rs 399 to Rs 800 this month. I'm concerned there might be unauthorized charges.",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I'm travelling abroad tomorrow and I'm not sure if my roaming pack will work. What if I get charged without the pack?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I got a message saying my number will be deactivated in 7 days. I don't want to lose my number. What do I do?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My auto-pay failed and I don't want to lose my plan benefits. Will there be any service disruption?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I'm seeing some unknown deductions from my account. Is my account compromised?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My child might have accidentally subscribed to some premium services on my number. How do I check and stop it?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I sent my Aadhaar for KYC last week. Is my personal information safe with your company?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My data is being consumed very fast even though I'm not using much. Could there be a virus using my data?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I got a missed call from an international number and now I'm worried about call-back scams. Did it affect my account?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I'm going to a remote area for a trek. Will I have any network coverage? I'm concerned about emergencies.",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "My number is linked to my bank accounts. If the SIM gets cloned, could someone access my banking?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "The payment portal timed out but money was debited. Will I get my money back?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      },
+      {
+        "query": "I haven't recharged in 20 days and my validity ends in 8 days. Will I lose my number if I don't recharge in time?",
+        "emotion": "worried",
+        "tone_match": true,
+        "tone_quality": 3
+      }
+    ]
+  },
+  "k_variation": {
+    "1": {
+      "avg_relevance": 4.05,
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "3": {
+      "avg_relevance": 4.0,
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "5": {
+      "avg_relevance": 4.0,
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "rouge_scores": {
+    "genai_rouge_l": 0.293,
+    "rag_only_rouge_l": 0.27,
+    "genai_scores": [
+      0.413,
+      0.359,
+      0.15,
+      0.33,
+      0.242,
+      0.382,
+      0.239,
+      0.268,
+      0.265,
+      0.206,
+      0.325,
+      0.226,
+      0.305,
+      0.23,
+      0.229,
+      0.612,
+      0.261,
+      0.359,
+      0.556,
+      0.303,
+      0.299,
+      0.277,
+      0.346,
+      0.258,
+      0.155,
+      0.215,
+      0.193,
+      0.207,
+      0.319,
+      0.265
+    ],
+    "rag_scores": [
+      0.374,
+      0.277,
+      0.081,
+      0.228,
+      0.171,
+      0.387,
+      0.176,
+      0.164,
+      0.26,
+      0.098,
+      0.16,
+      0.289,
+      0.196,
+      0.333,
+      0.194,
+      0.631,
+      0.095,
+      0.427,
+      0.473,
+      0.34,
+      0.158,
+      0.229,
+      0.469,
+      0.166,
+      0.145,
+      0.4,
+      0.276,
+      0.254,
+      0.335,
+      0.317
+    ],
+    "n_queries": 30
+  },
+  "confidence_intervals": {
+    "emotion_accuracy": {
+      "mean": 0.92,
+      "ci_lower": 0.87,
+      "ci_upper": 0.97
+    },
+    "genai_relevance": {
+      "mean": 4.07,
+      "ci_lower": 4.03,
+      "ci_upper": 4.12
+    },
+    "rag_relevance": {
+      "mean": 3.46,
+      "ci_lower": 3.3,
+      "ci_upper": 3.6
+    },
+    "tone_quality": {
+      "mean": 4.99,
+      "ci_lower": 4.97,
+      "ci_upper": 5.0
+    },
+    "tone_match": {
+      "mean": 1.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    },
+    "cross_model_tone_quality": {
+      "mean": 3.0,
+      "ci_lower": 3.0,
+      "ci_upper": 3.0
+    },
+    "cross_model_tone_match": {
+      "mean": 1.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0
+    },
+    "rouge_l_genai": {
+      "mean": 0.293,
+      "ci_lower": 0.262,
+      "ci_upper": 0.332
+    },
+    "rouge_l_rag": {
+      "mean": 0.27,
+      "ci_lower": 0.23,
+      "ci_upper": 0.318
+    }
+  },
+  "confused_errors": [
+    {
+      "query": "My phone shows 'E' instead of 4G sometimes. What does that mean? Is something wr",
+      "true_emotion": "confused",
+      "predicted": "worried",
+      "confidence": 0.8,
+      "keywords": [
+        "wrong",
+        "something"
+      ]
+    },
+    {
+      "query": "I ported my number but I'm still getting messages from my old operator. Is the p",
+      "true_emotion": "confused",
+      "predicted": "worried",
+      "confidence": 0.8,
+      "keywords": [
+        "porting",
+        "complete",
+        "messages",
+        "old operator"
+      ]
+    },
+    {
+      "query": "I activated international roaming but I'm not sure if it's working. How do I ver",
+      "true_emotion": "confused",
+      "predicted": "worried",
+      "confidence": 0.8,
+      "keywords": [
+        "concerned",
+        "not sure"
+      ]
+    },
+    {
+      "query": "Someone told me I need a special SIM for 5G. Is that true or does my current SIM",
+      "true_emotion": "confused",
+      "predicted": "neutral",
+      "confidence": 0.8,
+      "keywords": [
+        "true",
+        "false",
+        "SIM",
+        "5G"
+      ]
+    },
+    {
+      "query": "My account says 'active' but I can't make calls. This doesn't make sense.",
+      "true_emotion": "confused",
+      "predicted": "frustrated",
+      "confidence": 0.8,
+      "keywords": [
+        "can't make calls",
+        "doesn't make sense"
+      ]
+    },
+    {
+      "query": "I received a refund of Rs 150 but I claimed Rs 250. Why is the amount different?",
+      "true_emotion": "confused",
+      "predicted": "worried",
+      "confidence": 0.8,
+      "keywords": [
+        "refund",
+        "different",
+        "claimed"
+      ]
+    }
+  ],
+  "summary": {
+    "total_queries": 100,
+    "emotion_accuracy": 92.0,
+    "avg_genai_relevance": 4.07,
+    "avg_rag_relevance": 3.46,
+    "tone_match_rate": 100.0,
+    "avg_tone_quality": 4.99,
+    "genai_personalization": 76.8,
+    "rag_personalization": 12.3,
+    "genai_avg_latency_ms": 5988.8,
+    "rag_avg_latency_ms": 309.1,
+    "precision_at_1": 0.83,
+    "precision_at_2": 0.735,
+    "mrr": 0.85,
+    "ablation_no_emotion_relevance": 4.02,
+    "cross_model_tone_match_rate": 100.0,
+    "cross_model_avg_tone_quality": 3.0,
+    "genai_rouge_l": 0.293,
+    "rag_only_rouge_l": 0.27
+  }
+}
